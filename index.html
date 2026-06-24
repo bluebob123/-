@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>藏文勇者村｜首頁</title>
+<style>
+:root{
+  --brown:#7b4f25;
+  --gold:#d6b56d;
+  --cream:#fff8e8;
+  --ink:#2b2118;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#fff9ed 0%,#efe0c1 100%);
+}
+nav{
+  position:sticky;top:0;z-index:10;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:14px 7vw;background:#fffaf0cc;backdrop-filter:blur(8px);
+  border-bottom:1px solid #ead7b6;
+}
+.logo{font-weight:900;color:var(--brown);font-size:22px}
+nav a{color:var(--ink);text-decoration:none;margin-left:20px;font-weight:700}
+.hero{
+  min-height:72vh;
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:32px;
+  align-items:center;
+  padding:64px 7vw;
+}
+.kicker{color:var(--brown);font-weight:900;letter-spacing:.08em}
+h1{
+  font-size:clamp(40px,6vw,76px);
+  line-height:1.05;
+  margin:14px 0;
+}
+.hero p{font-size:20px;line-height:1.8;max-width:660px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.btn{
+  display:inline-block;
+  padding:15px 24px;
+  border-radius:999px;
+  background:var(--brown);
+  color:white;
+  text-decoration:none;
+  font-weight:900;
+}
+.btn.secondary{background:#ead7b6;color:var(--ink)}
+.card{
+  background:var(--cream);
+  border:1px solid #e3c994;
+  border-radius:28px;
+  padding:28px;
+  box-shadow:0 20px 50px #5b351722;
+}
+.tibetan{
+  font-family:"Noto Serif Tibetan","Microsoft Himalaya",serif;
+  font-size:92px;
+  text-align:center;
+  margin:10px 0 20px;
+}
+.quiz{
+  background:white;
+  border-radius:18px;
+  padding:18px;
+  border:1px solid #ead7b6;
+}
+.option{
+  padding:12px 14px;
+  margin-top:10px;
+  border-radius:12px;
+  background:#f4ead5;
+  font-weight:800;
+}
+.option.good{background:#dcefdc;color:#176b2c}
+section{padding:44px 7vw}
+.section-title{text-align:center;font-size:34px;margin:0 0 26px}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:18px;
+}
+.feature{
+  background:#fffaf0;
+  border:1px solid #ead7b6;
+  border-radius:22px;
+  padding:22px;
+}
+.feature h3{margin:0 0 10px;color:var(--brown)}
+.map{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  justify-content:center;
+}
+.stage{
+  background:#fffaf0;
+  border:1px solid #e3c994;
+  padding:14px 18px;
+  border-radius:16px;
+  font-weight:900;
+}
+footer{
+  text-align:center;
+  padding:32px;
+  background:#7b4f25;
+  color:white;
+}
+@media(max-width:800px){
+  .hero{grid-template-columns:1fr;padding-top:36px}
+  nav a{display:none}
+}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">藏文勇者村</div>
+  <div>
+    <a href="#features">特色</a>
+    <a href="#stages">關卡</a>
+    <a href="tibetan_learning_game.html">開始遊戲</a>
+  </div>
+</nav>
+
+<main>
+  <section class="hero">
+    <div>
+      <div class="kicker">TIBETAN LEARNING GAME</div>
+      <h1>用闖關遊戲<br>學會藏文字母與拼音</h1>
+      <p>
+        從三十字母、四音符、基礎拼音開始，逐步進入佛學詞彙與藏文文法。
+        適合佛學班、共修班與藏文初學者使用。
+      </p>
+      <div class="actions">
+        <a class="btn" href="tibetan_learning_game.html">開始學習</a>
+        <a class="btn secondary" href="#stages">查看關卡</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="tibetan">ཀ</div>
+      <div class="quiz">
+        <strong>請選出正確發音</strong>
+        <div class="option good">A. ka ✅</div>
+        <div class="option">B. ta</div>
+        <div class="option">C. pa</div>
+        <div class="option">D. ma</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2 class="section-title">學習特色</h2>
+    <div class="grid">
+      <div class="feature">
+        <h3>由淺入深</h3>
+        <p>從字母辨識開始，逐步加入母音、拼音、詞彙與文法。</p>
+      </div>
+      <div class="feature">
+        <h3>即時回饋</h3>
+        <p>答題後立即顯示正確答案與提示，適合反覆練習。</p>
+      </div>
+      <div class="feature">
+        <h3>佛學詞彙</h3>
+        <p>題庫可加入常見佛學名相，讓藏文學習連結經論閱讀。</p>
+      </div>
+      <div class="feature">
+        <h3>手機可用</h3>
+        <p>單一網頁即可執行，可放在 GitHub Pages 或學校網站。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="stages">
+    <h2 class="section-title">闖關地圖</h2>
+    <div class="map">
+      <div class="stage">① 字母村</div>
+      <div class="stage">② 音符森林</div>
+      <div class="stage">③ 拼音山洞</div>
+      <div class="stage">④ 佛學詞彙</div>
+      <div class="stage">⑤ 文法寺院</div>
+      <div class="stage">⑥ 心經神殿</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  藏文勇者村｜願正法久住
+</footer>
+</body>
+</html>
